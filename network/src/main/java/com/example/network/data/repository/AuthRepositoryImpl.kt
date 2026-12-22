@@ -14,6 +14,14 @@ import io.github.jan.supabase.postgrest.from
 
 class AuthRepositoryImpl : AuthRepository {
 
+    /**
+     * Реализация репозитория авторизации
+     *
+     * Дата: 22.12.2026
+     *
+     * Автор: Участник 1
+     */
+
     private suspend fun getUserId(): String {
         try {
             supabase.auth.awaitInitialization()
