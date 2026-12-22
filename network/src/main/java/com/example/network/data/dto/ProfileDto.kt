@@ -3,6 +3,15 @@ package com.example.network.data.dto
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
+
+/**
+ * Дто для модели данных супабейс
+ *
+ * Дата: 22.12.2026
+ *
+ * Автор: Участник 1
+ */
+
 @Serializable
 data class ProfileDto(
     @SerialName("id")

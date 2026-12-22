@@ -1,5 +1,13 @@
 package com.example.network.domain.model
 
+/**
+ * Чистая модель данных игры
+ *
+ * Дата: 22.12.2026
+ *
+ * Автор: Участник 1
+ */
+
 data class GameModel(
     val id: String = "",
     val createdAt: String = "",
