@@ -4,6 +4,14 @@ import io.github.jan.supabase.auth.Auth
 import io.github.jan.supabase.createSupabaseClient
 import io.github.jan.supabase.postgrest.Postgrest
 
+/**
+ * Объект для инициализации клиента супабейс
+ *
+ * Дата: 22.12.2026
+ *
+ * Автор: Участник 1
+ */
+
 object SupaBase {
     val supabase = createSupabaseClient(
         supabaseUrl = "https://acefwtwddvqxzrpqqpfu.supabase.co",

@@ -12,6 +12,14 @@ import com.example.network.domain.repository.ProfileRepository
 import io.github.jan.supabase.auth.auth
 import io.github.jan.supabase.postgrest.from
 
+/**
+ * Реализация репозитория профиля
+ *
+ * Дата: 22.12.2026
+ *
+ * Автор: Участник 1
+ */
+
 class ProfileRepositoryImpl : ProfileRepository {
 
     private suspend fun getUserId(): String {
@@ -58,6 +66,17 @@ class ProfileRepositoryImpl : ProfileRepository {
             return result.toDomain()
         } catch (e: Exception) {
             NetKitLogE("Profile info not geted error")
+            throw Exception(e.message)
+        }
+    }
+
+    override suspend fun getSessionId() {
+        NetKitLogI("Trying fetch session id")
+        try {
+            getUserId()
+            NetKitLogD("Fetch session id successfully")
+        } catch (e: Exception) {
+            NetKitLogE("Error fetch session id")
             throw Exception(e.message)
         }
     }
