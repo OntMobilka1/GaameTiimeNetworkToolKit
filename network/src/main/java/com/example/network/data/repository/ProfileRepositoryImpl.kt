@@ -81,4 +81,16 @@ class ProfileRepositoryImpl : ProfileRepository {
         }
     }
 
+    override suspend fun getAllProfiles(): List<ProfileModel> {
+        try {
+            val result = supabase.from("profiles")
+                .select()
+                .decodeList<ProfileDto>()
+                .map { it.toDomain() }
+            return result
+        } catch (e: Exception) {
+            throw Exception(e.message)
+        }
+    }
+
 }

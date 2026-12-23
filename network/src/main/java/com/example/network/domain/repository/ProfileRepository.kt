@@ -14,4 +14,5 @@ interface ProfileRepository {
     suspend fun updateProfile(profileModel: ProfileModel)
     suspend fun getProfileInfo(): ProfileModel
     suspend fun getSessionId()
+    suspend fun getAllProfiles() : List<ProfileModel>
 }

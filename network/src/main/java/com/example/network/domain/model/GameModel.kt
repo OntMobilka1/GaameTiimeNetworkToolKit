@@ -9,7 +9,7 @@ package com.example.network.domain.model
  */
 
 data class GameModel(
-    val id: String = "",
+    val id: Long = 0L,
     val createdAt: String = "",
     val name: String,
     // waiting playing finished

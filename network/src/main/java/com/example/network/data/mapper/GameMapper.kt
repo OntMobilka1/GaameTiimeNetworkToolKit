@@ -13,7 +13,7 @@ import com.example.network.domain.model.GameModel
 
 fun GameDto.toDomain() : GameModel {
     return GameModel(
-        id = this.id ?: "",
+        id = this.id ?: 0L,
         createdAt = this.createdAt ?: "",
         name = this.name,
         category = this.category,
@@ -33,7 +33,7 @@ fun GameDto.toDomain() : GameModel {
 
 fun GameModel.toDto() : GameDto {
     return GameDto(
-        id = this.id.ifEmpty { null },
+        id = this.id,
         createdAt = this.createdAt.ifEmpty { null },
         name = this.name,
         category = this.category,

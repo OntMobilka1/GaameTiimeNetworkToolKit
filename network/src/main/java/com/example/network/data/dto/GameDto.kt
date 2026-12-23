@@ -14,7 +14,7 @@ import kotlinx.serialization.Serializable
 @Serializable
 data class GameDto(
     @SerialName("id")
-    val id: String?,
+    val id: Long?,
     @SerialName("created_at")
     val createdAt: String?,
     @SerialName("name")

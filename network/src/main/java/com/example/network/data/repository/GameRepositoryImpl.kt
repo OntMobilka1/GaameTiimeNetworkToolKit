@@ -55,6 +55,7 @@ class GameRepositoryImpl : GameRepository {
                 .select()
                 .decodeList<GameDto>()
                 .map { it.toDomain() }
+            NetKitLogD("Successfully fetched ${result.size} games")
             return result
         } catch (e: Exception) {
             NetKitLogE("Error get games list")
