@@ -46,11 +46,13 @@ class AuthRepositoryImpl : AuthRepository {
     ) {
         NetKitLogI("Trying sign up")
         try {
+
             supabase.auth.signUpWith(Email) {
                 email = inputEmail
                 password = inputPass
             }
-            val data = profileModel.toDto()
+            val currentId = getUserId()
+            val data = profileModel.toDto().copy(id = currentId)
             supabase.from("profiles")
                 .insert(data)
             NetKitLogD("sign up complete")

@@ -1,6 +1,6 @@
 plugins {
     alias(libs.plugins.android.library)
-    kotlin("plugin.serialization") version "2.2.10"
+    kotlin("plugin.serialization") version "2.5.0"
 }
 
 android {
