@@ -13,9 +13,9 @@ import com.example.network.domain.model.GameModel
 interface GameRepository {
     suspend fun createGame(gameModel: GameModel)
     suspend fun gamesList() : List<GameModel>
-    suspend fun gameInfo(gameId: String): GameModel
-    suspend fun connectGame(gameId: String)
-    suspend fun saveMs(gameId: String, column: String, msResult: String)
-    suspend fun saveResult(gameId: String, winnerId: String)
+    suspend fun gameInfo(gameId: Long): GameModel
+    suspend fun connectGame(gameId: Long)
+    suspend fun saveMs(gameId: Long, column: String, msResult: String)
+    suspend fun saveResult(gameId: Long, winnerId: String)
     suspend fun fetchUserStats() : List<GameModel>
 }

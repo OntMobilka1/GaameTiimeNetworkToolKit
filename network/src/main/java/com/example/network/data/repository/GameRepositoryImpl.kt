@@ -63,7 +63,7 @@ class GameRepositoryImpl : GameRepository {
         }
     }
 
-    override suspend fun gameInfo(gameId: String): GameModel {
+    override suspend fun gameInfo(gameId: Long): GameModel {
         NetKitLogI("Get game info try")
         try {
             val result = supabase.from("games")
@@ -82,7 +82,7 @@ class GameRepositoryImpl : GameRepository {
         }
     }
 
-    override suspend fun connectGame(gameId: String) {
+    override suspend fun connectGame(gameId: Long) {
         NetKitLogI("Trying connect to a game")
         try {
             val currentId = getUserId()
@@ -105,7 +105,7 @@ class GameRepositoryImpl : GameRepository {
         }
     }
 
-    override suspend fun saveMs(gameId: String, column: String, msResult: String) {
+    override suspend fun saveMs(gameId: Long, column: String, msResult: String) {
         NetKitLogI("Trying to save ms")
         try {
             supabase.from("games")
@@ -123,7 +123,7 @@ class GameRepositoryImpl : GameRepository {
         }
     }
 
-    override suspend fun saveResult(gameId: String, winnerId: String) {
+    override suspend fun saveResult(gameId: Long, winnerId: String) {
         NetKitLogI("Trying to save result")
         try {
             supabase.from("games")
